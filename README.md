@@ -40,7 +40,7 @@ A simple Flask web application that accepts a name, bio, and HTTPS image URL, va
 ## Test the application
 
 ### Valid submission
-- Name: Trisha
+- Name: mamatha
 - Bio: BTech student and aspiring software developer.
 - Image URL: use a valid, publicly accessible HTTPS image URL.
 
