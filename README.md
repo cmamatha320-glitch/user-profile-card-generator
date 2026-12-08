@@ -77,7 +77,7 @@ Save them in a folder named `screenshots` and add them to this repository.
 
 The application successfully generates a profile card with valid user details.
 
-![Valid Submission](valid.png.jpeg)
+![Valid Submission](static/mamatha.png)
 
 2. Invalid Submission
 
